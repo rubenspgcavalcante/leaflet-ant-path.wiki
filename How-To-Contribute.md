@@ -1,6 +1,4 @@
-# How to Contribute
-
-## Important checks
+# Important checks
 - Before creating any pull requests, please open an issue explaining the situation
 - Be sure to follow the eslint rules
 - Be sure, **before opening the pull request**, to test the existent code and/or create tests if you made a new feature or
